@@ -72,12 +72,30 @@ Values are type placeholders from the API's published schema, not real data.
 {
   "market_news": [
     {
-      "title": "string",
-      "url": "https://example.com/...",
+      "title": "CNH Industrial upgraded at BofA as farm equipment recovery takes shape",
+      "url": "https://seekingalpha.com/news/4682517-cnh-industrial-upgraded-at-bofa-as-farm-equipment-recovery-takes-shape",
       "tickers": [
-        "string"
+        "CNH"
       ],
-      "publication_date": "2026-01-01T12:00:00Z",
+      "publication_date": "2026-12-15T08:08:50-05:00",
+      "comments_count": 0
+    },
+    {
+      "title": "Goldman Sachs set to lead rivals in US equity capital markets in 2026 - report",
+      "url": "https://seekingalpha.com/news/4682507-goldman-sachs-set-to-lead-rivals-in-us-equity-capital-markets-in-2026-report",
+      "tickers": [
+        "GS"
+      ],
+      "publication_date": "2026-12-15T08:08:04-05:00",
+      "comments_count": 0
+    },
+    {
+      "title": "eBay integrates Depop as it looks to reach younger consumers",
+      "url": "https://seekingalpha.com/news/4682516-ebay-integrates-depop-as-it-looks-to-reach-younger-consumers",
+      "tickers": [
+        "EBAY"
+      ],
+      "publication_date": "2026-12-15T08:07:49-05:00",
       "comments_count": 0
     }
   ],
@@ -126,13 +144,33 @@ Values are type placeholders from the API's published schema, not real data.
 {
   "stock_ideas": [
     {
-      "title": "string",
-      "author": "string",
-      "ticker": "string",
-      "stance": "string",
-      "summary": "string",
-      "url": "https://example.com/...",
-      "publication_date": "2026-01-01T12:00:00Z",
+      "title": "Mosaic: A Brutal Downcycle Is Creating A Long-Term Buying Opportunity",
+      "author": "IWA Research",
+      "ticker": "MOS",
+      "stance": "Bullish",
+      "summary": "",
+      "url": "https://seekingalpha.com/article/4977911-mosaic-a-brutal-downcycle-is-creating-a-long-term-buying-opportunity#source=section%3Aanalysis%7Csection_asset%3Aheadline%7Curl_first_level%3Astock-ideas",
+      "publication_date": "2026-12-15T07:59:51-05:00",
+      "comments_count": 0
+    },
+    {
+      "title": "If I Could Only Own 5 Stocks, I'd Buy These",
+      "author": "Leo Nelissen",
+      "ticker": "TDG",
+      "stance": "Bullish",
+      "summary": "",
+      "url": "https://seekingalpha.com/article/4977525-if-i-could-only-own-5-stocks-id-buy-these#source=section%3Aanalysis%7Csection_asset%3Aheadline%7Curl_first_level%3Astock-ideas",
+      "publication_date": "2026-12-15T07:30:00-05:00",
+      "comments_count": 0
+    },
+    {
+      "title": "Rio Tinto Is Preparing For Life Beyond Iron Ore (Upgrade)",
+      "author": "Kenio Fontes",
+      "ticker": "RIO",
+      "stance": "Bullish",
+      "summary": "",
+      "url": "https://seekingalpha.com/article/4977897-rio-tinto-is-preparing-for-life-beyond-iron-ore-upgrade#source=section%3Aanalysis%7Csection_asset%3Aheadline%7Curl_first_level%3Astock-ideas",
+      "publication_date": "2026-12-15T07:30:00-05:00",
       "comments_count": 0
     }
   ],
@@ -181,31 +219,27 @@ Values are type placeholders from the API's published schema, not real data.
 {
   "technical_and_fundamental_analysis": {
     "technical_indicator_summaries": {
-      "rsi": "string",
-      "macd": "string",
-      "moving_averages": "string"
+      "rsi": "Neutral",
+      "macd": "Buy",
+      "moving_averages": "Buy"
     },
     "author_opinions": [
       {
-        "author": "string",
-        "stance": "string",
-        "summary": "string"
+        "author": "Tangerine Tan Capital",
+        "stance": "Bullish",
+        "summary": "Apple: Rented AI, Hidden Costs, And A Premium Valuation (Rating Downgrade)"
+      },
+      {
+        "author": "Delta Analyst",
+        "stance": "Bullish",
+        "summary": "Apple: The $599 Million Test For Preserving Services Margins"
       }
     ],
     "bull_vs_bear_arguments": {
-      "bull": [
-        "string"
-      ],
-      "bear": [
-        "string"
-      ]
+      "bull": [],
+      "bear": []
     },
-    "earnings_call_transcripts": [
-      {
-        "speaker": "string",
-        "text": "string"
-      }
-    ]
+    "earnings_call_transcripts": []
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
