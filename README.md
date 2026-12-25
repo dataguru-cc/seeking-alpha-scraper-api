@@ -2,15 +2,15 @@
 
 Scrape Seeking Alpha with a JSON API. This repo has working Python examples for DataGuru's Seeking Alpha scraper APIs: Seeking Alpha Market News, Seeking Alpha Stock Ideas and Seeking Alpha Technical & Fundamental Analysis.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0008 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Seeking Alpha APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Seeking Alpha Market News](#seeking-alpha-market-news) | Scrape breaking market and stock news from Seeking Alpha including headline, tickers, publish timestamp, comments count, and URL. | $0.0012 | [https://dataguru.cc/apis/seekingalpha-market-news/](https://dataguru.cc/apis/seekingalpha-market-news/) |
-| [Seeking Alpha Stock Ideas](#seeking-alpha-stock-ideas) | Scrape stock ideas and investment strategies from Seeking Alpha including title, author, ticker, stance, summary, date, and URL. | $0.0012 | [https://dataguru.cc/apis/seekingalpha-stock-ideas/](https://dataguru.cc/apis/seekingalpha-stock-ideas/) |
-| [Seeking Alpha Technical & Fundamental Analysis](#seeking-alpha-technical-fundamental-analysis) | Scrape technical indicator summaries, author opinions, bull vs. bear arguments, and earnings call transcripts with executive speaker labels from Seeking Alpha. | $0.0022 | [https://dataguru.cc/apis/seekingalpha-analysis/](https://dataguru.cc/apis/seekingalpha-analysis/) |
+| [Seeking Alpha Market News](#seeking-alpha-market-news) | Scrape breaking market and stock news from Seeking Alpha including headline, tickers, publish timestamp, comments count, and URL. | $0.0008 | [https://dataguru.cc/apis/seekingalpha-market-news/](https://dataguru.cc/apis/seekingalpha-market-news/) |
+| [Seeking Alpha Stock Ideas](#seeking-alpha-stock-ideas) | Scrape stock ideas and investment strategies from Seeking Alpha including title, author, ticker, stance, summary, date, and URL. | $0.0008 | [https://dataguru.cc/apis/seekingalpha-stock-ideas/](https://dataguru.cc/apis/seekingalpha-stock-ideas/) |
+| [Seeking Alpha Technical & Fundamental Analysis](#seeking-alpha-technical-fundamental-analysis) | Scrape technical indicator summaries, author opinions, bull vs. bear arguments, and earnings call transcripts with executive speaker labels from Seeking Alpha. | $0.0011 | [https://dataguru.cc/apis/seekingalpha-analysis/](https://dataguru.cc/apis/seekingalpha-analysis/) |
 
 ## Quick start
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Scrape breaking market and stock news from Seeking Alpha including headline, tickers, publish timestamp, comments count, and URL.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/seekingalpha/market-news`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/seekingalpha-market-news/
 - Documentation: https://dataguru.cc/documentation/seekingalpha-market-news/
@@ -117,7 +117,7 @@ Values are type placeholders from the API's published schema, not real data.
 Scrape stock ideas and investment strategies from Seeking Alpha including title, author, ticker, stance, summary, date, and URL.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/seekingalpha/stock-ideas`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/seekingalpha-stock-ideas/
 - Documentation: https://dataguru.cc/documentation/seekingalpha-stock-ideas/
@@ -192,7 +192,7 @@ Values are type placeholders from the API's published schema, not real data.
 Scrape technical indicator summaries, author opinions, bull vs. bear arguments, and earnings call transcripts with executive speaker labels from Seeking Alpha.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/seekingalpha/analysis`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0011 per successful request ($1.10 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/seekingalpha-analysis/
 - Documentation: https://dataguru.cc/documentation/seekingalpha-analysis/

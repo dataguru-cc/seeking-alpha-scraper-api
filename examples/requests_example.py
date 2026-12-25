@@ -1,9 +1,9 @@
 """Seeking Alpha scraper API: requests example.
 
 Runs DataGuru's Seeking Alpha APIs and prints the JSON they return:
-  - Seeking Alpha Market News: $0.0012 per successful request ($1.20 per 1,000)
-  - Seeking Alpha Stock Ideas: $0.0012 per successful request ($1.20 per 1,000)
-  - Seeking Alpha Technical & Fundamental Analysis: $0.0022 per successful request ($2.20 per 1,000)
+  - Seeking Alpha Market News: $0.0008 per successful request ($0.80 per 1,000)
+  - Seeking Alpha Stock Ideas: $0.0008 per successful request ($0.80 per 1,000)
+  - Seeking Alpha Technical & Fundamental Analysis: $0.0011 per successful request ($1.10 per 1,000)
 
 Setup:
     pip install -r requirements.txt
