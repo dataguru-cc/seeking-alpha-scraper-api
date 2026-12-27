@@ -46,7 +46,7 @@ Scrape breaking market and stock news from Seeking Alpha including headline, tic
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/seekingalpha/market-news`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/seekingalpha-market-news/
 - Documentation: https://dataguru.cc/documentation/seekingalpha-market-news/
 
@@ -118,7 +118,7 @@ Scrape stock ideas and investment strategies from Seeking Alpha including title,
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/seekingalpha/stock-ideas`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/seekingalpha-stock-ideas/
 - Documentation: https://dataguru.cc/documentation/seekingalpha-stock-ideas/
 
@@ -193,7 +193,7 @@ Scrape technical indicator summaries, author opinions, bull vs. bear arguments, 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/seekingalpha/analysis`
 - Price: $0.0011 per successful request ($1.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/seekingalpha-analysis/
 - Documentation: https://dataguru.cc/documentation/seekingalpha-analysis/
 
